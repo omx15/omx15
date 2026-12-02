@@ -111,19 +111,13 @@ Practical learning and testing covering common web vulnerabilities, security tes
 - Kubernetes and DevSecOps Security
 - Cloud Security
 
-## `github_activity`
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=omx15&show_icons=true&hide_border=true&theme=transparent&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=omx15&layout=compact&hide_border=true&theme=transparent)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=omx15&theme=transparent&hide_border=true)
 
 ## `connect_with_me`
 
 - GitHub: [@omx15](https://github.com/omx15)
 - LinkedIn: https://www.linkedin.com/in/omkar-gadekar/
-- Portfolio: [Add your portfolio URL]
+- Portfolio: https://omx15.github.io/portfolio/
 
 ---
 
