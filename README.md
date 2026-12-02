@@ -122,7 +122,7 @@ Practical learning and testing covering common web vulnerabilities, security tes
 ## `connect_with_me`
 
 - GitHub: [@omx15](https://github.com/omx15)
-- LinkedIn: [Add your LinkedIn profile URL]
+- LinkedIn: https://www.linkedin.com/in/omkar-gadekar/
 - Portfolio: [Add your portfolio URL]
 
 ---
